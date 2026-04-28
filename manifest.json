@@ -1,0 +1,26 @@
+
+{
+  "manifest_version": 3,
+  "name": "Betteradmin",
+  "version": "1.1",
+  "description": "Removes Copilot and chat buttons/elements from m365.cloud.microsoft",
+  "permissions": [
+    "storage"
+  ],
+  "options_ui": {
+    "page": "options.html",
+    "open_in_tab": false
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "*://m365.cloud.microsoft/*",
+        "*://*.cloud.microsoft/*"
+      ],
+      "js": [
+        "content.js"
+      ],
+      "run_at": "document_idle"
+    }
+  ]
+}

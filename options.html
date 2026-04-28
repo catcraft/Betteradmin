@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Betteradmin Settings</title>
+  <link rel="stylesheet" type="text/css" href="options.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Betteradmin Settings</h1>
+
+    <div class="section">
+      <h2>Office.com (m365.cloud.microsoft)</h2>
+      <div class="setting">
+        <label for="removeCopilotElements">Remove Copilot Elements</label>
+        <input type="checkbox" id="removeCopilotElements">
+      </div>
+      <div class="setting">
+        <label for="addAdminCenterButton">Add Admin Center Button</label>
+        <input type="checkbox" id="addAdminCenterButton">
+      </div>
+    </div>
+
+    <div class="section">
+      <h2>Admin Center (admin.microsoft.com)</h2>
+      <div class="setting">
+        <label for="useMonochromeIcon">Use monochrome Copilot icon</label>
+        <input type="checkbox" id="useMonochromeIcon">
+      </div>
+      <div class="setting">
+        <h3>Copilot Options</h3>
+        <div class="radio-group">
+          <label>
+            <input type="radio" name="copilotOption" value="reorganize">
+            Reorganize (move Copilot/Agents under Setup)
+          </label>
+          <br>
+          <label>
+            <input type="radio" name="copilotOption" value="remove">
+            Remove Copilot/Agents links
+          </label>
+          <br>
+          <label>
+            <input type="radio" name="copilotOption" value="none">
+            No change
+          </label>
+        </div>
+      </div>
+    </div>
+
+    <div class="section">
+      <h2>Misc</h2>
+      <div class="setting">
+        <label for="enableBetteradminBadge">Enable Betteradmin Badge</label>
+        <input type="checkbox" id="enableBetteradminBadge">
+      </div>
+      <div class="setting">
+        <label for="logToConsole">Log to Console</label>
+        <input type="checkbox" id="logToConsole">
+      </div>
+    </div>
+
+    <div class="section">
+      <h2>Admin Patterns</h2>
+      <div class="setting">
+        <p>Define patterns (case-insensitive) to identify admin accounts by display name.</p>
+        <div id="patterns-list"></div>
+        <div class="pattern-add">
+          <input type="text" id="new-pattern" placeholder="Add new pattern">
+          <button id="add-pattern-btn">Add</button>
+        </div>
+      </div>
+    </div>
+
+    <div id="status"></div>
+    <button id="save">Save Settings</button>
+  </div>
+  <script src="options.js"></script>
+</body>
+</html>
